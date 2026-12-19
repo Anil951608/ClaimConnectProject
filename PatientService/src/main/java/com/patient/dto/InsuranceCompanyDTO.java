@@ -1,0 +1,15 @@
+package com.patient.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class InsuranceCompanyDTO {
+
+	private Long insuranceCompId;
+	private String insuranceCompName;
+	private String insuranceCompEmail;
+}
