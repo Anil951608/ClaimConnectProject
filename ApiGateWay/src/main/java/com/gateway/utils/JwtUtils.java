@@ -12,7 +12,7 @@ import io.jsonwebtoken.security.Keys;
 @Component
 public class JwtUtils {
 
-	public static final String SECRET = "JYny0aDpb7EvQ/GLVzDdhC2uPsPpk6Ify8Uny96xmLo=";
+	public static final String SECRET = "ADD YOUR OWN SECRET KEY";
 
 	public Long extractUserId(String token) {
 		final Claims claims = extractAllClaims(token);
